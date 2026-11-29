@@ -1,0 +1,40 @@
+name: Publish core font release v24
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/release-round-24.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    if: github.repository == 'yepjules/dyekon-fonts' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify approved public distribution
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(cat VERSION)" = "24"
+          sha256sum --check --quiet SHA256SUMS
+          cd downloads
+          echo "f09b9108914ea8c282953ea4e6e44cb7b796e65dce6f4bc5e6c9aa6fefc082b5  Dyekon-OFL-24.zip" | sha256sum --check
+          sha256sum --check Dyekon-OFL-24.zip.sha256
+      - name: Publish verified ZIP and checksum
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          if gh release view v24 --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "v24 already exists. Existing releases are left intact."
+            exit 0
+          fi
+          gh release create v24 downloads/Dyekon-OFL-24.zip downloads/Dyekon-OFL-24.zip.sha256 \
+            --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "Dyekon v24" \
+            --notes "Round 24 adds complete Latin Extended-A coverage across Dyekon, Dyekon Text, and Dyekon Mono. The package contains 21 faces in TTF and WOFF2 under SIL OFL 1.1. All 42 font binaries retain OpenType version 1.902." --latest

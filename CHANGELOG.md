@@ -1,5 +1,10 @@
 # Changelog
 
+## v24 — 2026-11-28
+
+- Added complete Latin Extended-A coverage (U+0100–U+017F) across all 13 Dyekon, four Dyekon Text and four Dyekon Mono faces.
+- Shipped 21 TTFs and 21 matching WOFF2s. The package version is 24 and the embedded OpenType version remains 1.902.
+
 ## v23 — 2026-11-19
 
 - Dyekon and Dyekon Text carry the approved Round 23 drawings, including the middle V on lowercase **m** in all 17 faces.
