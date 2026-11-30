@@ -6,7 +6,7 @@ Hand-drawn and outlined by Jules Raymond with minor contributions by Beatrice an
 
 Round 25 revises spacing and class kerning in the 17 proportional faces. It also refines punctuation gaps and the weight of lowercase **s**, its accented forms, and the rupee sign (₨). The four Mono faces keep their fixed advances.
 
-The current package is **v25**. Every font retains its embedded OpenType version of **1.902**. [Download v25](https://github.com/yepjules/dyekon-fonts/releases/download/v25/Dyekon-OFL-25.zip) · [Changelog](CHANGELOG.md)
+The current package is **v25**. Every font carries OpenType version **25.000**. [Download v25](https://github.com/yepjules/dyekon-fonts/releases/download/v25/Dyekon-OFL-25.zip) · [Changelog](CHANGELOG.md)
 
 ## Families
 
