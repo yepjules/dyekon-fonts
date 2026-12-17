@@ -1,179 +1,179 @@
 {
   "package": "Dyekon OFL fonts",
-  "version": "25",
-  "delivery": "Round 25",
+  "version": "26",
+  "delivery": "Round 26",
   "license": "OFL-1.1",
   "copyright": "Copyright \u00a9 2026 Life Nerds LLC.",
   "faces": 21,
   "files": [
     {
       "path": "ttf/Dyekon-Black.ttf",
-      "sha256": "8c929d50c364bfd807666a713d7ae8ed9531f9433002cb5fc2369f7b56b6cb4e"
+      "sha256": "bd40573ca1edb50d044e832016fce78dc43de06112f16815bdf2046600de38f0"
     },
     {
       "path": "woff2/Dyekon-Black.woff2",
-      "sha256": "fa9aeb0cd86861e50df0a7052169d73f4b357bcf9ce459303334e5e732b4cbf7"
+      "sha256": "101667dc456ab85cb4c375a034e0b7a9d4ed0ead8738d6cc3c8c4e218b996796"
     },
     {
       "path": "ttf/Dyekon-BlackItalic.ttf",
-      "sha256": "7d8a46ab9a473689b6f6170b944137e840364f07b3d78c22e616c79b22cbe24f"
+      "sha256": "b94f1e23d7e79d88275820f9ce2c3d33582c64c7badb0431c433a9275f7fe289"
     },
     {
       "path": "woff2/Dyekon-BlackItalic.woff2",
-      "sha256": "20384e95e3757e926426617840361ddfd78d9ecf2f8ec68552cf9a5984065a5e"
+      "sha256": "459aa0bcaede45b7b4c28e23b26a493d70331d10e5e2d0f32f86cdcc2d8ecdd2"
     },
     {
       "path": "ttf/Dyekon-Bold.ttf",
-      "sha256": "f4ff4a676d444324573900b87a954fe02b6f0def2e30e773378c796833a74684"
+      "sha256": "be0959a1c0fa2807f2ede98d817d7b0c939abb3927338dd2b2ed0c04ab766f4d"
     },
     {
       "path": "woff2/Dyekon-Bold.woff2",
-      "sha256": "924f5ae8161d8e033b501d7a94e44a472c44e01022bf2196d64fb1aae1a26366"
+      "sha256": "7afc63fb453bdc24b63049daa9673284312a39e81ac6841007bcd310eadd1b72"
     },
     {
       "path": "ttf/Dyekon-BoldItalic.ttf",
-      "sha256": "2daa181399bf3f423d26dfccca553d1922023f7062772a6f51c04e5a924198e4"
+      "sha256": "c82a245257dc5b578e8f11a5964ec0a69ab0515575299acb77863ff21f7c96b0"
     },
     {
       "path": "woff2/Dyekon-BoldItalic.woff2",
-      "sha256": "d210999795d1ea4cee417212cd0200a4b77976987a17f0d10e19a3649bf041cb"
+      "sha256": "030c753126e6a96c5c7e7782678bc5f607f862967b1be5dec5bb8104e3ce3057"
     },
     {
       "path": "ttf/Dyekon-CondensedBlack.ttf",
-      "sha256": "e4b2ef5f36b58f12430172bf4e748129d8d13a389c399ccfdbfdb64b19da574a"
+      "sha256": "5b3fa94f5e6cdceda5d754b0615ef36d92f45066965adaecb481e29883256fce"
     },
     {
       "path": "woff2/Dyekon-CondensedBlack.woff2",
-      "sha256": "a8a3a1d3ec005edcf90dbee9355260fabbca54a924101de546e47e4c67480668"
+      "sha256": "d2e90791e93dc8bedac427333e624a9175d3f85db4da8ba331c7e71690ae8f43"
     },
     {
       "path": "ttf/Dyekon-CondensedBold.ttf",
-      "sha256": "36e49842cd41528d682613462b7b10506e87f04c1970df20ff01086b76d94940"
+      "sha256": "fdc8bc3b8dd396b852216d75e1984af038542dbcbb6f3f0f61ee2e29a986728b"
     },
     {
       "path": "woff2/Dyekon-CondensedBold.woff2",
-      "sha256": "36d9b1e95b27525132a886613f22313ac6e9b9a6217679f6111b7325c1dfe3a7"
+      "sha256": "2f8c3faf5726c9b238fb8393a12ad03a86e5dcefeef79ea0d0719d95f98ab992"
     },
     {
       "path": "ttf/Dyekon-CondensedLight.ttf",
-      "sha256": "201ac7602f08b147a0ad39740ca545edf1e35ed3691df5c775fde2d303b074e2"
+      "sha256": "2eb64580aa3f1192efeddda86ccf7ced81a3e8c9b422d6b2ab71fae7edf57054"
     },
     {
       "path": "woff2/Dyekon-CondensedLight.woff2",
-      "sha256": "d937d1516524f73c87285cfc818adb7169fe69af47d9d088bd8b88152cd13909"
+      "sha256": "245dafc04611ff051a621c93d72d948bfe1dcc67ec8f32acb49b53318c7bb78d"
     },
     {
       "path": "ttf/Dyekon-Italic.ttf",
-      "sha256": "196357293101a1d64fde7b1f02a82af792fe90758237a369d31cbb33f13983a9"
+      "sha256": "f4f37a43bec74d6d0c04e6132bfb4a50d5cca237ddb477e336a155c2ca297bc9"
     },
     {
       "path": "woff2/Dyekon-Italic.woff2",
-      "sha256": "e3e74b3550dd918b71c10eb228bb899123ae4f06aee07d8c9fcfae750433f225"
+      "sha256": "534fffe228876214a95c2e5f058abde70902fd2a2ce83d3569be0cfbf2b4b329"
     },
     {
       "path": "ttf/Dyekon-Light.ttf",
-      "sha256": "79b868a64bb132a62513fe5a93736d4d1740c968267c9adf2ad5ebed083c8a85"
+      "sha256": "1bf1fbe29fab7f4f5c82a7cea23a2c08ba8ab80fce9fe014ce81ccf95631e338"
     },
     {
       "path": "woff2/Dyekon-Light.woff2",
-      "sha256": "20f6f64d2aed9ee9dc781e9012bdb6d80be3a7bf6521ffb487374787ff974c1f"
+      "sha256": "1119c0b2a44875ce2db207e34cb112332988cdbd0fd6dd502fbaa8cdcd19a072"
     },
     {
       "path": "ttf/Dyekon-LightItalic.ttf",
-      "sha256": "1cfae5003398f9a68cedf767e194ad7752251e4cc23f120e31341bc4ad2ad355"
+      "sha256": "a4233a2ce5679ede45451cd7fb182f9801ec75a77f15610c8d55290da2c76771"
     },
     {
       "path": "woff2/Dyekon-LightItalic.woff2",
-      "sha256": "e9a1a9d96e67e83a5a5b8e92abbab5481aa2f56cb3c2b63a1bbd6ed668a74d6f"
+      "sha256": "2a049b44aebe360ecd2f3edd82aa595e51b398d4e47aebff8fd25f0a6b233ef0"
     },
     {
       "path": "ttf/Dyekon-Regular.ttf",
-      "sha256": "0ba541b1eded491b597706b207a6cd42370965a32cf3347fccbe392af4191ea5"
+      "sha256": "fa97fa34d956c3848f9dd676b947e7a6b30e04a41b9792de64e00ba5aae2225b"
     },
     {
       "path": "woff2/Dyekon-Regular.woff2",
-      "sha256": "bfad0c52795d02137b1b87a45f9c06a33b0c1f6f7d9966472225f3e3e80fef04"
+      "sha256": "a011cca43aff135a444e6f711e92fb4898a863f6aab10f91f7b0d45a8b33fc6f"
     },
     {
       "path": "ttf/Dyekon-Semibold.ttf",
-      "sha256": "9cd152aecbde9e0d7c19ee21a5db0b60fdba8cf5ebf556e1d2b0b2fd4f26fb97"
+      "sha256": "8ab1b29c5d1b740c0faf8a1ffd62465756f82e91a6114c1448f457c02a194cae"
     },
     {
       "path": "woff2/Dyekon-Semibold.woff2",
-      "sha256": "dd9284d324278fc1aade95ec54c23ffa264c10223359eedf5f61e6a866d770c6"
+      "sha256": "b6a1b8e068a053dc2a5c5e8b5ac4fa4fd58ca02821776ec5340a7d53f102e470"
     },
     {
       "path": "ttf/Dyekon-SemiboldItalic.ttf",
-      "sha256": "a1b68a73cd79ef000d9034752be8810a78120c47c4d6defdc89d65f9352b82e5"
+      "sha256": "6fbd98a5a870745d236e5bd58a6f619a9d34958830e3bcc70f5b0e5252b755a1"
     },
     {
       "path": "woff2/Dyekon-SemiboldItalic.woff2",
-      "sha256": "2901c8490c01f3be7be4cd2baf85da149c42db0f1dfe5ae69685b601a2bb7da6"
+      "sha256": "3ae63c090c765ff87b10bb4827f029b3b5482f06c3158cb24531002c4659e592"
     },
     {
       "path": "ttf/DyekonText-Bold.ttf",
-      "sha256": "5b953c15c0e69e97cd86305313f32e83e09ec7d149dbfb8c3eef237a85d47137"
+      "sha256": "5127893f101f6c4f4be6499d939e1492556414fd068eb6f6edc14dfeb3df24d4"
     },
     {
       "path": "woff2/DyekonText-Bold.woff2",
-      "sha256": "929a31ed82ba6a2e72efd6b0f4471bdb98d00ccafdd31ce72dafa392052a13aa"
+      "sha256": "bba31760a01a636178f504bd66ae7f12fb66830c055a5735d7f143eabd05a62e"
     },
     {
       "path": "ttf/DyekonText-BoldItalic.ttf",
-      "sha256": "8c90a14231a63cb71823ae2724ae1f5813c4efffac4db6678657af95ae26688c"
+      "sha256": "d525dd152fd41b97f5f182526c6297d6a343540c2243879fdd2dd1f6a0d19c55"
     },
     {
       "path": "woff2/DyekonText-BoldItalic.woff2",
-      "sha256": "c4d6a8fb75e5675c0f7a1214c8cdf493047f735069d3e45026f39df12f357725"
+      "sha256": "0755a863491569cdc0acfb5f3a6ff4a2ac427f477ed8f9034c24fe7f488b222f"
     },
     {
       "path": "ttf/DyekonText-Italic.ttf",
-      "sha256": "72311736b7d497997b0c4ecc6ad189f8ab243824400a9b3a9ef061aae76d508e"
+      "sha256": "107bde3721a0e8142ac4ba68985aa9257b38ebe182eaddbfc1c50ff66d39c494"
     },
     {
       "path": "woff2/DyekonText-Italic.woff2",
-      "sha256": "4e97f64e1455ff3a63a90b9f5e2589c5d3005b90c8f0e32227b52003a1f4ada2"
+      "sha256": "57cda4aeea3411dbaba0b950b1f44ef506a765cd71e875c808bbe8ea649322c3"
     },
     {
       "path": "ttf/DyekonText-Regular.ttf",
-      "sha256": "d95107a37a2992442db2a335426d9ec7f41737fe352f970ed5ffb798c3d018bf"
+      "sha256": "86ad3a82e1fa7aa40ef3dde7fc4ca7d5877f5b03810f5c8ed06b0796fe33b267"
     },
     {
       "path": "woff2/DyekonText-Regular.woff2",
-      "sha256": "4454876ce3d328fa4a4063e56e385a2bc486b6d3b533abe5aa4b9cf7e037f1b3"
+      "sha256": "d9df4629a16618d13e7624194846c0705fa92921c54f85f637e5c939fc961164"
     },
     {
       "path": "ttf/DyekonMono-Bold.ttf",
-      "sha256": "a26dbc6eed268e44ea5c131d78f8205184252ffeac0a60f02978093ed7ab9ca4"
+      "sha256": "c4d773fa7adfaf1f8d228172e8aa5c8308ce97c1f79924d88922cc99fadc3bf3"
     },
     {
       "path": "woff2/DyekonMono-Bold.woff2",
-      "sha256": "25007b4ff4360c010b66bb963be2fe6ded616e84799b53bbdeb0ee733bf60718"
+      "sha256": "335c0d4e0332599585cac59bc913110db8c9239ebb52b36389c8fe9a8375c4db"
     },
     {
       "path": "ttf/DyekonMono-BoldItalic.ttf",
-      "sha256": "8e3192830b7fd286b732aa677b3e04c5cbe32d4b45094dc69d1b5bb91b3ca84f"
+      "sha256": "ff019c718edfac1dd7a3e48d14d645e8b8e983a3e2c2ea447ddbdd945799f685"
     },
     {
       "path": "woff2/DyekonMono-BoldItalic.woff2",
-      "sha256": "0c1f5bc10163e4dee95abdda3788d37f388754dad2e5d0f2f51c5ba98b9f1ee2"
+      "sha256": "b1f30db94352e53fd26ec0b2c6f16915cd89651154705203517c10518df630ed"
     },
     {
       "path": "ttf/DyekonMono-Italic.ttf",
-      "sha256": "89179f25da7a10bec2a8f47bc3b62e58ae789008cf61e699cb6fb6a069b7e6b3"
+      "sha256": "3ce920fa5d217ab169320717a7274246c034f67802ac5791a5fc3bca07466f83"
     },
     {
       "path": "woff2/DyekonMono-Italic.woff2",
-      "sha256": "2c2c1be4f67807d589392b49b3e6b8837b7a80628af1f1849964e0a1840ac4f6"
+      "sha256": "e7bcefac7591200581bb762a9804228058dee82fcbaec18a078ef4f71242a246"
     },
     {
       "path": "ttf/DyekonMono-Regular.ttf",
-      "sha256": "f980085dd934ee92731768acdd4b2c57b189eb46aac77cdcec97e30a0c1d76e0"
+      "sha256": "657dfc9347f3c660c4779f32a088d37c1bb8de564e09ddff287ee7d8be9bf19c"
     },
     {
       "path": "woff2/DyekonMono-Regular.woff2",
-      "sha256": "73cce9e528dae87ac4bb2cd2c9692080960a664635536e3554084d407664880e"
+      "sha256": "9031b22809e6b58c22fda612ebe5e9b0420037eeb517653c43bf1e9530a6cd84"
     }
   ],
-  "openTypeVersion": "25.000"
+  "openTypeVersion": "26.000"
 }
