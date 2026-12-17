@@ -4,9 +4,9 @@ The OFL edition of **Dyekon**, **Dyekon Text**, and **Dyekon Mono**, by Jules / 
 
 Hand-drawn and outlined by Jules Raymond with minor contributions by Beatrice and Arthur Raymond.
 
-Round 25 revises spacing and class kerning in the 17 proportional faces. It also refines punctuation gaps and the weight of lowercase **s**, its accented forms, and the rupee sign (₨). The four Mono faces keep their fixed advances.
+Round 26 opens up spacing in Dyekon and Dyekon Text. Narrow letters in Text gain more room while m and w keep their widths. The four Mono styles retain their fixed grid. The update includes 19 drawing changes across nine styles, including Light t and ł, Bold V, Black $, and the Mono Regular ﬁ and ﬂ glyphs.
 
-The current package is **v25**. Every font carries OpenType version **25.000**. [Download v25](https://github.com/yepjules/dyekon-fonts/releases/download/v25/Dyekon-OFL-25.zip) · [Changelog](CHANGELOG.md)
+The current package is **v26**. Every font carries OpenType version **26.000**. [Download v26](https://github.com/yepjules/dyekon-fonts/releases/download/v26/Dyekon-OFL-26.zip) · [Changelog](CHANGELOG.md)
 
 ## Families
 
@@ -20,7 +20,7 @@ Dyekon Text is a distinct reading design; its upright styles use a double-storey
 
 ## Download and install
 
-Download and extract **[Dyekon-OFL-25.zip](https://github.com/yepjules/dyekon-fonts/releases/download/v25/Dyekon-OFL-25.zip)**. Open the `.ttf` files in [`ttf/`](ttf/) and use your operating system's font installer. Install only the styles you need.
+Download and extract **[Dyekon-OFL-26.zip](https://github.com/yepjules/dyekon-fonts/releases/download/v26/Dyekon-OFL-26.zip)**. Open the `.ttf` files in [`ttf/`](ttf/) and use your operating system's font installer. Install only the styles you need.
 
 ## Use on the web
 
@@ -56,19 +56,19 @@ These are static fonts. Request an available weight, style, and stretch from the
 
 Check your intended text at its final display size. Fine strokes, dense accents, and stacked combining marks can lose detail at small sizes. Dyekon Mono has no automatic `fi` or `fl` ligature substitution.
 
-Tall and deep accent stacks can extend beyond them and may clip in a fixed-height text box. Test stacked accents with the line height you intend to use.
+Tall and deep accent stacks can extend beyond the line box and may clip in a fixed-height text box. Test stacked accents with the line height you intend to use.
 
 The original native rendering checks covered TTF in Chrome on macOS. They do not establish acceptance on every browser, operating system, or display.
 
 ## Versioning
 
-The package version identifies the approved design round. Git tags prefix that value with `v`, as in `v25`. The manifest records the embedded font version separately. [Package version](VERSION) · [Manifest](manifest.json)
+The package version identifies the approved design round. Git tags prefix that value with `v`, as in `v26`. The manifest records the embedded font version separately. [Package version](VERSION) · [Manifest](manifest.json)
 
 The earlier Round 21b package is archived under its original tag, `v1.902`. Use a tagged release when you need a fixed package. [Round 21b release](https://github.com/yepjules/dyekon-fonts/releases/tag/v1.902)
 
 ## Package integrity
 
-[`manifest.json`](manifest.json) lists SHA-256 hashes for all 42 font files. The exported font bytes and embedded version numbers are unchanged from the approved delivery. This is a distribution repository for compiled fonts; editable sources and build tooling are not included.
+[`manifest.json`](manifest.json) lists SHA-256 hashes for all 42 font files. This repository contains the compiled OFL fonts and their distribution files.
 
 On macOS or a system with `shasum`, verify the package from its root:
 
