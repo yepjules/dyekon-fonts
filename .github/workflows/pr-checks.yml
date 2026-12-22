@@ -1,0 +1,32 @@
+name: Repository checks
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Verify distribution checksums and font formats without publishing
+        run: |
+          sha256sum --check --quiet SHA256SUMS
+          (cd downloads && sha256sum --check --quiet ./*.zip.sha256)
+          python3 - <<'PY'
+          from pathlib import Path
+          from zipfile import ZipFile
+          ttf = {p.stem: p for p in Path('ttf').glob('*.ttf')}
+          web = {p.stem: p for p in Path('woff2').glob('*.woff2')}
+          assert ttf and ttf.keys() == web.keys()
+          for name in ttf:
+              assert ttf[name].read_bytes()[:4] == bytes.fromhex('00010000')
+              assert web[name].read_bytes()[:4] == b'wOF2'
+          for archive in Path('downloads').glob('*.zip'):
+              with ZipFile(archive) as z:
+                  assert z.testzip() is None and len(z.namelist()) > 0
+          PY
