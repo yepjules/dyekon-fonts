@@ -1,5 +1,11 @@
 # Changelog
 
+## v27 — 2026-12-26
+
+Round 27 adds 240 Unicode symbols to each of the 21 styles of Dyekon, Dyekon Text and Dyekon Mono. The new set includes arrows, pointing hands, ornaments, weather signs, musical symbols, circled numbers and box drawing characters. The four Mono styles keep their fixed 600-unit grid.
+
+The distribution includes 21 TTFs and 21 matching WOFF2s under the SIL Open Font License 1.1. Every font carries OpenType version 27.000.
+
 ## v26 — 2026-12-16
 
 Round 26 opens up spacing in Dyekon and Dyekon Text. Narrow letters in Text gain more room while m and w keep their widths. The four Mono styles retain their fixed grid. The update includes 19 drawing changes across nine styles, including Light t and ł, Bold V, Black $, and the Mono Regular ﬁ and ﬂ glyphs.

@@ -4,9 +4,9 @@ The OFL edition of **Dyekon**, **Dyekon Text**, and **Dyekon Mono**, by Jules / 
 
 Hand-drawn and outlined by Jules Raymond with minor contributions by Beatrice and Arthur Raymond.
 
-Round 26 opens up spacing in Dyekon and Dyekon Text. Narrow letters in Text gain more room while m and w keep their widths. The four Mono styles retain their fixed grid. The update includes 19 drawing changes across nine styles, including Light t and ł, Bold V, Black $, and the Mono Regular ﬁ and ﬂ glyphs.
+Round 27 adds 240 Unicode symbols to each of the 21 styles of Dyekon, Dyekon Text and Dyekon Mono. The new set includes arrows, pointing hands, ornaments, weather signs, musical symbols, circled numbers and box drawing characters. The four Mono styles keep their fixed 600-unit grid.
 
-The current package is **v26**. Every font carries OpenType version **26.000**. [Download v26](https://github.com/yepjules/dyekon-fonts/releases/download/v26/Dyekon-OFL-26.zip) · [Changelog](CHANGELOG.md)
+The current package is **v27**. Every font carries OpenType version **27.000**. [Download v27](https://github.com/yepjules/dyekon-fonts/releases/download/v27/Dyekon-OFL-27.zip) · [Changelog](CHANGELOG.md)
 
 ## Families
 
@@ -20,7 +20,7 @@ Dyekon Text is a distinct reading design; its upright styles use a double-storey
 
 ## Download and install
 
-Download and extract **[Dyekon-OFL-26.zip](https://github.com/yepjules/dyekon-fonts/releases/download/v26/Dyekon-OFL-26.zip)**. Open the `.ttf` files in [`ttf/`](ttf/) and use your operating system's font installer. Install only the styles you need.
+Download and extract **[Dyekon-OFL-27.zip](https://github.com/yepjules/dyekon-fonts/releases/download/v27/Dyekon-OFL-27.zip)**. Open the `.ttf` files in [`ttf/`](ttf/) and use your operating system's font installer. Install only the styles you need.
 
 ## Use on the web
 
@@ -62,7 +62,7 @@ The original native rendering checks covered TTF in Chrome on macOS. They do not
 
 ## Versioning
 
-The package version identifies the approved design round. Git tags prefix that value with `v`, as in `v26`. The manifest records the embedded font version separately. [Package version](VERSION) · [Manifest](manifest.json)
+The package version identifies the approved design round. Git tags prefix that value with `v`, as in `v27`. The manifest records the embedded font version separately. [Package version](VERSION) · [Manifest](manifest.json)
 
 The earlier Round 21b package is archived under its original tag, `v1.902`. Use a tagged release when you need a fixed package. [Round 21b release](https://github.com/yepjules/dyekon-fonts/releases/tag/v1.902)
 
